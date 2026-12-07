@@ -1,3 +1,6 @@
+/*
+Leia um número com 3 dígitos e imprima ele invertido.
+*/
 #include <stdio.h>
  
 int main() {
